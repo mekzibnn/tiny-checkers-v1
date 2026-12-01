@@ -24,7 +24,7 @@ def jm(a,s,k,dd,oc,th,tk,cr,ph,ot):
   if not th>>m&1:continue
   f=1;t=tk|1<<m
   if not k and cr>>l&1:ot.append((ph+(l,),t,1))
-  else:jm(a,l,k,dd,oc&~1<<m,th&~1<<m,t,cr,ph+(l,),ot)
+  else:jm(a,l,k,dd,oc&~(1<<m),th&~(1<<m),t,cr,ph+(l,),ot)
  if not f and tk:ot.append((ph,tk,0))
 def gn(B,W,K,sd):
  z=B if sd==0 else W;h=W if sd==0 else B;o=B|W;c=0xF0000000 if sd==0 else 15;ds=(0,1) if sd==0 else (2,3);ot=[];m=z
