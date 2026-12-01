@@ -28,7 +28,7 @@ another, until the trial is done.
 
 ## Limits
 
-- `main.py` is 3,974 bytes (cap 4,096); the whole repo is under 8,192.
+- `main.py` is 3,970 bytes (cap 4,096); the whole repo is under 8,192.
 - About 0.3 s a move on average, well inside the 10 s move limit and
   the 360 s trial clock.
 - No model calls, no network beyond the env.

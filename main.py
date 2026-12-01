@@ -1,5 +1,5 @@
 import os,json,urllib.request as u
-N=['%s%d'%(chr(97+2*(i%4)+(i//4&1)),i//4+1) for i in range(32)]
+N=[chr(97+2*(i%4)+(i//4&1))+str(i//4+1) for i in range(32)]
 S=[[-1]*4 for _ in range(32)];J=[[-1]*4 for _ in range(32)]
 for i in range(32):
  r=i//4;f=2*(i%4)+(r&1)
